@@ -1,6 +1,8 @@
 Firstly, Open the `opensumi/core` project, run:
 
 ```sh
+npm install
+npm run build
 lerna exec --no-bail "yarn link --link-folder ~/.yarn-link-sumi"
 ```
 
