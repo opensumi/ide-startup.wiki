@@ -1,3 +1,7 @@
+目前下面这个方法会导致没有 link `@opensumi/di` 导致报错。
+
+---
+
 Firstly, Open the `opensumi/core` project, run:
 
 ```sh
