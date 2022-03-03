@@ -1,14 +1,15 @@
 Firstly, Open the `opensumi/core` project, run:
 
 ```sh
-npm install
-npm run build
+yarn
+yarn build
 lerna exec --no-bail "yarn link --link-folder ~/.yarn-link-sumi"
 ```
 
 and run this scripts in `opensumi/ide-startup` to link package:
 
 ```sh
+yarn
 yarn link --link-folder ~/.yarn-link-sumi @opensumi/ide-addons
 yarn link --link-folder ~/.yarn-link-sumi @opensumi/ide-components
 yarn link --link-folder ~/.yarn-link-sumi @opensumi/ide-connection
